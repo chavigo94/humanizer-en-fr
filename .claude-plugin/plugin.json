@@ -1,0 +1,9 @@
+{
+  "name": "humanizer-en-fr",
+  "description": "Rewrite AI-sounding French and English prose in the author's voice, then check that no fact moved.",
+  "version": "2.0.0",
+  "author": { "name": "Humanizer FR/EN contributors" },
+  "license": "MIT",
+  "keywords": ["writing", "editing", "humanizer", "french", "francais", "prose", "style"],
+  "skills": ["./"]
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Humanizer FR/EN : avant et après</title>
+<desc id="d">Avant : un paragraphe gonflé de formules. Après : les mêmes faits en deux phrases. Contrôle : nombres conservés.</desc>
+<rect width="960" height="400" rx="14" fill="#f7f4ee"/>
+<g font-size="15" font-weight="600"><text x="40" y="48" fill="#a2432f">Avant</text><text x="520" y="48" fill="#22684b">Après</text></g>
+<rect x="479" y="34" width="1" height="250" fill="#d9d2c4"/>
+<g font-size="18" fill="#57514a">
+<text x="40" y="86">À l’ère du numérique, le télétravail s’impose</text>
+<text x="40" y="114">comme un véritable levier. Il est important de</text>
+<text x="40" y="142">noter que, sur 212 salariés, 64 % se concentrent</text>
+<text x="40" y="170">mieux chez eux, soulignant ainsi l’importance</text>
+<text x="40" y="198">cruciale de la flexibilité. Cependant, 31 %</text>
+<text x="40" y="226">évoquent un sentiment d’isolement. En somme,</text>
+<text x="40" y="254">il y a des défis et des opportunités.</text></g>
+<g font-size="22" fill="#1f1c18">
+<text x="520" y="92">Sur 212 salariés, 64 % se concentrent</text>
+<text x="520" y="126">mieux chez eux. Mais 31 % évoquent</text>
+<text x="520" y="160">un sentiment d’isolement.</text></g>
+<rect x="40" y="306" width="880" height="62" rx="8" fill="#1f2a26"/>
+<text x="62" y="344" font-size="17" fill="#cfe8db" font-family="Consolas, Menlo, monospace">$ python scripts/check.py avant.txt apres.txt    OK  nombres / numbers (3)</text>
+</svg>

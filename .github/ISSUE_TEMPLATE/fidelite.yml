@@ -1,0 +1,15 @@
+name: Fait modifié / Changed fact
+description: La réécriture a changé le sens / The rewrite changed the meaning
+labels: [fidelity]
+body:
+  - type: textarea
+    id: before
+    attributes: { label: Original }
+    validations: { required: true }
+  - type: textarea
+    id: after
+    attributes: { label: Réécriture / Rewrite }
+    validations: { required: true }
+  - type: input
+    id: model
+    attributes: { label: Agent et modèle / Agent and model }

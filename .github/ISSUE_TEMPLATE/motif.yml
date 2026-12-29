@@ -1,0 +1,20 @@
+name: Nouveau motif / New pattern
+description: Proposer une tournure à ajouter au catalogue / Suggest a phrase for the catalogue
+labels: [pattern]
+body:
+  - type: dropdown
+    id: language
+    attributes: { label: Langue / Language, options: [Français, English] }
+    validations: { required: true }
+  - type: textarea
+    id: before
+    attributes: { label: Avant / Before, description: Un extrait réel, sans donnée privée / A real excerpt without private data }
+    validations: { required: true }
+  - type: textarea
+    id: after
+    attributes: { label: Après / After, description: Sans fait ajouté / No added fact }
+    validations: { required: true }
+  - type: textarea
+    id: keep
+    attributes: { label: Quand faut-il le garder ? / When should it stay? }
+    validations: { required: true }

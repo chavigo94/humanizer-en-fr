@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "humanizer-en-fr",
+  "owner": { "name": "Humanizer FR/EN contributors" },
+  "description": "Humanizer for French and English prose.",
+  "plugins": [
+    {
+      "name": "humanizer-en-fr",
+      "source": "./",
+      "description": "Rewrite AI-sounding French and English prose in the author's voice, then check that no fact moved.",
+      "license": "MIT"
+    }
+  ]
+}
